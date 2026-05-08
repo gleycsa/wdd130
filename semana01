@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cidade Favorita - Campo Maior</title>
+</head>
+<body>
+
+    <h1>Minha Cidade Favorita: Campo Maior</h1>
+
+    <p>
+        Campo Maior é uma cidade localizada no estado do Piauí, no Brasil. 
+        É conhecida pela sua história, cultura e pelo povo acolhedor. 
+        A cidade possui belas paisagens, festas tradicionais e uma culinária muito apreciada.
+    </p>
+
+    <p>
+        Um dos acontecimentos mais importantes da cidade é a Batalha do Jenipapo, 
+        que marcou a luta pela independência do Brasil. Campo Maior também é famosa 
+        pelos seus monumentos históricos e pela tranquilidade que oferece aos moradores e visitantes.
+    </p>
+
+    <img 
+        src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Igreja_de_Santo_Ant%C3%B4nio_-_Campo_Maior_-_Piau%C3%AD.jpg" 
+        alt="Igreja histórica em Campo Maior"
+        width="500"
+    >
+
+</body>
+</html>
